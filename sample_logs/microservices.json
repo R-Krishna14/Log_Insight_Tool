@@ -1,0 +1,17 @@
+[
+  {"timestamp": "2025-01-12T10:15:30Z", "level": "INFO", "service": "web-server", "message": "Server started on port 3000"},
+  {"timestamp": "2025-01-12T10:16:45Z", "level": "INFO", "service": "auth", "message": "User authentication module loaded"},
+  {"timestamp": "2025-01-12T10:18:20Z", "level": "ERROR", "service": "database", "message": "Connection to PostgreSQL failed: Connection refused", "error_code": "DB001"},
+  {"timestamp": "2025-01-12T10:18:21Z", "level": "ERROR", "service": "database", "message": "Database pool exhausted", "error_code": "DB002"},
+  {"timestamp": "2025-01-12T10:19:00Z", "level": "WARN", "service": "cache", "message": "Redis connection unstable, switching to local cache"},
+  {"timestamp": "2025-01-12T10:20:15Z", "level": "ERROR", "service": "payment", "message": "Payment processing failed: Invalid credit card", "transaction_id": "txn_123456"},
+  {"timestamp": "2025-01-12T10:21:30Z", "level": "CRITICAL", "service": "security", "message": "Multiple failed login attempts detected from IP 192.168.1.100", "ip": "192.168.1.100"},
+  {"timestamp": "2025-01-12T10:22:45Z", "level": "ERROR", "service": "email", "message": "SMTP server unreachable: Connection timeout", "smtp_server": "mail.company.com"},
+  {"timestamp": "2025-01-12T10:24:00Z", "level": "WARN", "service": "storage", "message": "Disk usage critical: 90% full on /var/data"},
+  {"timestamp": "2025-01-12T10:25:15Z", "level": "ERROR", "service": "api", "message": "Rate limit exceeded for API key: api_key_789", "api_key": "api_key_789"},
+  {"timestamp": "2025-01-12T10:26:30Z", "level": "INFO", "service": "monitoring", "message": "Health check completed: 3 services down"},
+  {"timestamp": "2025-01-12T10:27:45Z", "level": "CRITICAL", "service": "system", "message": "Memory usage exceeded 95%: OOM killer may activate"},
+  {"timestamp": "2025-01-12T10:29:00Z", "level": "ERROR", "service": "backup", "message": "Backup process failed: Network error during upload", "backup_id": "backup_20250112"},
+  {"timestamp": "2025-01-12T10:30:15Z", "level": "WARN", "service": "ssl", "message": "SSL certificate for *.company.com expires in 5 days"},
+  {"timestamp": "2025-01-12T10:31:30Z", "level": "INFO", "service": "database", "message": "Database connection restored after failover"}
+]
